@@ -657,24 +657,3 @@
     }
 
     function showUnpausableVideo() {
-      document.getElementById('download-screen').style.display = 'none';
-      const videoScreen = document.getElementById('video-screen');
-      const player = document.getElementById('yt-player');
-
-      // Reproducción automática, sin controles, sin atajos de teclado y en bucle
-      player.src = "https://www.youtube.com/embed/dnYl5qZjIlM?autoplay=1&controls=0&disablekb=1&modestbranding=1&rel=0&playsinline=1&loop=1&playlist=dnYl5qZjIlM";
-      videoScreen.style.display = 'block';
-
-      // Bloquear teclas (espacio, escape, flechas, etc.) y clic derecho
-      window.addEventListener('keydown', e => {
-        e.preventDefault();
-        e.stopPropagation();
-      }, true);
-
-      window.addEventListener('contextmenu', e => {
-        e.preventDefault();
-      }, true);
-    }
-  </script>
-</body>
-</html>
